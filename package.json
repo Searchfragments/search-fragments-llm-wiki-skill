@@ -1,0 +1,15 @@
+{
+  "name": "search-fragments-llm-wiki-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Karpathy LLM Wiki and Hermes skill that checks wiki pages with Search Fragments before saving.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check-note.mjs"
+  }
+}
