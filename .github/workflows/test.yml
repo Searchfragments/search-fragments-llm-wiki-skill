@@ -1,0 +1,24 @@
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test
+      - name: Copy check
+        run: |
+          if grep -RInE --exclude-dir=.git --exclude-dir=node_modules --exclude=copy.test.mjs --exclude=test.yml 'backed up|100% correct|\bnever\b|\balways\b|guaranteed|spell check|citation checker|claim checker|built to decline rather than guess|Successful arrival|Confident drop-off|\bHCA\b' .; then
+            echo 'Banned wording found'
+            exit 1
+          fi
