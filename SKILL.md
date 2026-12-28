@@ -1,6 +1,6 @@
 ---
 name: search-fragments-check
-description: "Cross-check answers and research in one place: fact-check a document, an AI or agent answer, or a half-memory against every source, with sources."
+description: "Check LLM Wiki pages with Search Fragments before saving: Found, Leads, Contradicted, or Not reachable, with web sources."
 version: 0.1.0
 author: Search Fragments
 license: MIT
