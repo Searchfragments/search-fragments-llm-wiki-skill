@@ -1,5 +1,7 @@
 # Search Fragments LLM Wiki skill
 
+[![GitHub stars](https://img.shields.io/github/stars/Searchfragments/search-fragments-llm-wiki-skill?style=social)](https://github.com/Searchfragments/search-fragments-llm-wiki-skill/stargazers) [![Free at searchfragments.com](https://img.shields.io/badge/free-searchfragments.com-2f6fed)](https://searchfragments.com)
+
 Cross-check answers and research in one place: fact-check a document, an AI or agent answer, or a half-memory against every source, with sources.
 
 This skill is for Hermes Agent (`official/research/llm-wiki`) and for Karpathy LLM Wiki vaults. Before a wiki page is saved or updated, it checks the claims and citations on that page and writes a `Checked by Search Fragments` block with **Found**, **Leads**, **Contradicted**, or **Not reachable**, plus original web source URLs.
@@ -100,6 +102,8 @@ Checked with [Search Fragments](https://searchfragments.com).
 ## Privacy
 
 Note text is sent to `searchfragments.com` for checking; document text is not stored in the logs.
+
+If Search Fragments saves you a search, a ⭐ on this repo helps other people find it.
 
 ## Support
 
